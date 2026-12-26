@@ -1,7 +1,7 @@
 # Contributors
 
 - [Moruku (@moruku36)](https://github.com/moruku36) — project author and maintainer.
-- [Codex (@codex)](https://github.com/codex) — AI assistance with dependency updates and MCP compatibility validation.
+- [Codex (@codex)](https://github.com/codex) — AI assistance with dependency updates, MCP compatibility validation, and isolated product profiles.
 
 Substantive Codex contributions are attributed in the relevant commits with:
 

@@ -56,6 +56,7 @@ For artifact intake, local verification, Windows install notes, authenticated HT
 - [Documentation index](docs/README.md) — requirements, architecture, research, implementation plan and acceptance records.
 - [Local setup and operation](docs/local-setup.md) — detailed commands and optional adapter boundaries.
 - [Update and VDP preflight](docs/update-and-vdp-preflight.md) — version checks, staged dependency updates, and per-run harness use.
+- [Better Auth product profile](examples/better-auth/README.md) — pinned, network-isolated HTTP/SQLite acceptance controls and registration recipe.
 - [Harness design](docs/08-analysis-harness.md) · [Contracts and acceptance cases](docs/11-contracts-and-acceptance.md).
 - [Evaluation design](docs/09-evaluation.md) · [Run report template](templates/run-report.md).
 

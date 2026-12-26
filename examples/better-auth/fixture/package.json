@@ -1,0 +1,7 @@
+{
+  "name": "better-auth-harness-product-profile",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "dependencies": { "better-auth": "1.7.32" }
+}

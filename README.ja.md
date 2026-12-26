@@ -55,8 +55,13 @@ ctf-mcp-server --transport stdio --active-run $runId
 
 - [資料索引](docs/README.ja.md)：要件、構成、研究、実装計画、受入記録。
 - [ローカルセットアップと運用](docs/local-setup.ja.md)：詳細コマンドと任意アダプタの境界。
+- [更新とVDP開始時の確認](docs/update-and-vdp-preflight.md)（英語）：版確認、段階的な依存更新、毎回のハーネス利用。
 - [ハーネス設計](docs/08-analysis-harness.ja.md)・[実装契約と受入ケース](docs/11-contracts-and-acceptance.ja.md)。
 - [評価設計](docs/09-evaluation.ja.md)・[調査レポート雛形](templates/run-report.ja.md)。
+
+## Contributors
+
+共同著者表記付きコミットによるAI支援の貢献を含む[貢献者一覧](CONTRIBUTORS.md)を参照してください。
 
 ## ライセンス
 

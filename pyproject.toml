@@ -11,9 +11,9 @@ requires-python = ">=3.12"
 license = { text = "UNLICENSED" }
 authors = [{ name = "Moruku" }]
 dependencies = [
-    "fastmcp==4.1.8",
-    "mcp==2.3.0",
-    "pydantic==2.14.3",
+    "fastmcp==4.2.11",
+    "mcp==2.4.1",
+    "pydantic==2.14.4",
     "jsonschema[format-nongpl]==4.26.0",
 ]
 

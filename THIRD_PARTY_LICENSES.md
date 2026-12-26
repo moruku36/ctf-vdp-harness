@@ -1,14 +1,14 @@
 # Third-Party Licenses (P1 Foundation)
 
-Recorded for Python 3.15.2 local test environment (`C:\Users\kenta\.gemini\antigravity\scratch\.ctf-vdp-harness-venv`) in accordance with `docs/10-implementation-plan(.ja).md` and `docs/11-contracts-and-acceptance(.ja).md`.
+The primary pins below were refreshed on 2026-12-26; see the [dependency refresh record](records/dependency-refresh-2026-12-26.md). The full resolved inventory further below preserves the earlier P1 Python 3.15.2 test environment and is not a lockfile for the refreshed Linux environment.
 
 ## Pinned Primary & Dev Dependencies (`pyproject.toml`)
 
 | Package | Version | License | Notes |
 |---|---|---|---|
-| `fastmcp` | `4.1.8` | `Apache-2.0` | Requires `PYYAML_FORCE_LIBYAML=0` when building transitive `PyYAML==6.0.3` on Windows Python 3.15 without MSVC Build Tools |
-| `mcp` | `2.3.0` | `MIT` | Official MCP SDK |
-| `pydantic` | `2.14.3` | `MIT` | Strict contract validation |
+| `fastmcp` | `4.2.11` | `Apache-2.0` | Linux candidate validated; the historical Windows build note below has not been revalidated for this update |
+| `mcp` | `2.4.1` | `MIT` | Official MCP SDK |
+| `pydantic` | `2.14.4` | `MIT` | Strict contract validation |
 | `jsonschema[format-nongpl]` | `4.26.0` | `MIT` | **Must use `format-nongpl`** instead of `format` to exclude GPLv3+ `rfc3987` |
 | `pytest` | `9.2.0` | `MIT` | Dev/test extra |
 
@@ -16,7 +16,7 @@ Recorded for Python 3.15.2 local test environment (`C:\Users\kenta\.gemini\antig
 
 On Windows with Python 3.15.2 and no MSVC Build Tools (`cl.exe`), `PyYAML==6.0.3` has no prebuilt `cp315-win_amd64` wheel on PyPI. Setting `PYYAML_FORCE_LIBYAML=0` disables the optional C extension (`yaml._yaml`) and builds a pure-Python `py3-none-any` wheel cleanly.
 
-## Full Resolved Dependency Inventory (80 Project + Dev Distributions; 0 Copyleft / 0 Unknown)
+## Historical P1 Resolved Dependency Inventory (80 Project + Dev Distributions)
 
 Inspected via `importlib.metadata` from installed distributions (tool installer `pip==26.3` [`MIT`] excluded from runtime list; `pip` is also `MIT`):
 
